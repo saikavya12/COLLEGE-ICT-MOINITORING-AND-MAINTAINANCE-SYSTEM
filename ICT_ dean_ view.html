@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Dean View</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="ICT_dean_view_style.css">
+</head>
+<body> 
+      <p class="heading">ICT Dean Login</p>  
+
+        <nav>
+          <img src="../img/ICT logo1.jpg" class="logo">
+          <ul>
+            <li><a href="#">View</a></li>
+            <li><a href="#" class="fas fa-user"></a></li>
+          </ul>
+        </nav>
+        <section class="ict-form">
+		   
+            <p class="title">Narayna Engineering College :: Nellore</p>
+            
+            <table class="form">
+              <?php
+	
+              //Connect to the database
+              $conn = mysqli_connect('localhost', 'root', '', 'ict');
+
+              // Check connection
+              if (!$conn) {
+              die("Connection failed: " . mysqli_connect_error());
+              }
+
+              // Query to check if the user exists
+              $query = "SELECT * FROM request ";
+              $result = mysqli_query($conn, $query);
+
+
+              if(!$result) {
+              die('Could not get data: ' . mysql_error());
+              }
+             ?>
+
+            <table class=form border=1>
+            <tr>
+            <th>Sno</th>
+            <th>Date</th>
+            <th>Department</th>
+            <th>Item Name</th>
+            <th>Quantity</th>
+            <th>Problem Description</th>
+            <th>Status</th>
+            </tr>
+  
+            <?php
+            //this is to display your data
+            while($row=mysqli_fetch_array($result,MYSQLI_ASSOC))
+            {
+            ?>
+            <tr>
+               <form action="ICTDeanStatus.php" method="post">
+             <td><input type="text" name="sno" id="sno" value="<?php echo $row['Sno']?>" > </td>
+             <td><input type="text" value="<?php echo $row['Date']?>" ></td>
+             <td><input type="text" value="<?php echo $row['Department']?>" ></td>
+             <td><input type="text" value="<?php echo $row['Item_Name']?>" ></td>
+             <td><input type="text" value="<?php echo $row['Quantity']?>" ></td>
+             <td><input type="text" value="<?php echo $row['Problem_Description']?>" ></td>
+             <td>
+              <select name="status" id="status">
+               <option value="select">--Select--</option>
+               <option value="Forward">Forward</option>
+               <option value="Reject">Reject</option>
+             </select>
+            </td>
+            <td><input type="Submit" value="Submit"></td>
+             
+           </tr>
+  
+          <?php
+            }//end while
+          ?>
+             </table>
+          <?php
+ 
+ 
+             mysqli_close($conn);
+          ?>	
+
+
+            
+            </table>
+		  </form>
+        </section>
+</body>
+</html>

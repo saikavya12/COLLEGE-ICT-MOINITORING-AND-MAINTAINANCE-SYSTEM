@@ -1,0 +1,46 @@
+body{   
+    align-items: center;
+    min-height:100vh;
+    background: url(ICT_bg_img.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* overflow:hidden; */
+} 
+
+#nav-bar{ 
+    margin: auto;
+    padding: auto;
+    width:100%;
+    margin-top: 30px;
+    height: max-content;
+}
+
+#nav{
+    display:flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items:center;
+    list-style:none;
+    background-color: rgb(35, 35, 91);
+    height:50px; 
+}
+
+#nav li a{
+    color:white;
+    cursor:pointer;
+    font-size: larger;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#nav li a :hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.heading {
+    color:white;
+    text-align: center;
+    font-size:x-large;
+    font-weight: bold;
+} 

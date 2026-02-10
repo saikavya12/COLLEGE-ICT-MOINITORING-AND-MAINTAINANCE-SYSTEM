@@ -1,0 +1,142 @@
+body {
+  align-items: center;
+  min-height: 100vh;
+  background: url("../img/ICT_bg_img.jpg") no-repeat;
+  background-size: cover;
+  background-position: center;
+  /* overflow:hidden; */
+}
+
+nav {
+  background: darkblue;
+  width: 100%;
+  height: 50px;
+  padding: 0px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  width: 120px;
+  height: 40px;
+}
+
+nav ul {
+  width: 100%;
+  text-align: right;
+}
+
+nav ul li {
+  display: inline-block;
+  list-style: none;
+  margin: 10px 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.heading {
+  color: white;
+  text-align: center;
+  font-size: x-large;
+  font-weight: bold;
+}
+
+.ict-form {
+  width: 1000px;
+  height: 400px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  padding: 30px 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 6%;
+  overflow-y: auto;
+}
+
+.title {
+  text-align: center;
+  font-weight: bolder;
+  font-size: larger;
+}
+
+.para {
+  text-wrap: wrap;
+}
+
+.form {
+  width: 800px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.date input[type="text"] {
+  box-sizing: border-box;
+  margin: 0;
+  border: none;
+  padding: 5px;
+}
+
+.form td {
+  padding: 5px;
+}
+
+.form input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  border: none;
+  padding: 5px;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+#forward {
+  background-color: rgb(121, 237, 121);
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+#reject {
+  background-color: red;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn {
+  font-size: 17px;
+  padding: 0.5em 2em;
+  border: transparent;
+  background: dodgerblue;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 86%;
+  margin-left: 7%;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  background: rgb(2, 0, 36);
+  background: linear-gradient(
+    90deg,
+    rgba(30, 144, 255, 1) 0%,
+    rgba(0, 212, 255, 1) 100%
+  );
+}
+
+.btn:active {
+  transform: translate(0em, 0.2em);
+}
